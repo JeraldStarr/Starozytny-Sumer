@@ -607,10 +607,10 @@ export const urls = [
 	"/podstrony/podstrony-historia/krolowie/utuhengal.html",
 	"/podstrony/podstrony-historia/krolowie/ur-nansze.html",
 	
+	"/podstrony/podstrony_poziom_1_miasta/ur.html",
 	"/podstrony/podstrony_poziom_1_sztuka/plaskorzezba.html",
 	"/podstrony/podstrony_poziom_1_podania/sumeryjska_lista_krolow.html",
 	"/podstrony/miasta.html",
-	"/podstrony/podstrony-historia/sumerowie_semici.html",
 
     "/podstrony/bogowie.html"
 ];
@@ -622,10 +622,10 @@ export const titles = [
 	"Utuhengal",
 	"Ur-Nansze",
 	
+	"Ur",
 	"Płaskorzeźba",
 	"Sumeryjska lista królów",
 	"Sumeryjskie miasta",
-	"Sumerowie i Semici",
 
     "Sumeryjscy bogowie"
 ];
@@ -637,10 +637,10 @@ export const iconsURLs = [
 	"/grafika/ikonka/ikonka_standardowa.gif",
 	"/grafika/ikonka/ur-nansze.png",
 
+	"/grafika/ikonka/ur.gif",
 	"/grafika/ikonka/plaskorzezba.gif",
 	"/grafika/ikonka/sumeryjska_lista_krolow.gif",
 	"/grafika/ikonka/miasta.gif",
-	"/grafika/ikonka/ikonka_standardowa.gif",
 
     "/grafika/ikonka/bogowie.gif"
 ];
@@ -655,15 +655,14 @@ export const texts = [
 	mieście, jako o ojczyźnie, lecz pojmowano ją szerzej – jako cały kraj ...`,
 	`Teksty wspominają o nim jako o budowniczym kanałów i świątyń dla Ningirsu oraz Bau. 
 	Na potrzeby swoich prac sprowadzał drewno i kamień z gór Masz ...`,
-	
+
+	`Ur powstało w okresie Ubajd, prawdopodobnie pod koniec VI tysiąclecia p.n.e. Z niewielkiej osady stopniowo przekształciło się w ...`,
 	`Reliefy są bardzo dobrym źródłem informacji nie tylko o sztuce, ale również i o życiu Sumerów. 
 	Patrząc na płaskorzeźbione przedstawienia odbiorca nie gubi się w nieznanych szczegółach religii ...`,
 	`Nie ma żadnego powodu, żeby ufać informacjom zawartym w tym dokumencie. Nie da się według 
 	Sumeryjskiej listy królów zrekonstruować chronologii władców sumeryjskich ...`,
 	`Zabudowa była na ogół nieuporządkowana, a miasta przecinały wąskie, niekiedy kręte lub ślepe 
 	uliczki. Wiele z nich prowadziło do głównej części miasta, czyli ... `,
-	`Na początku II tys. p.n.e. rozwój Sumeru został zahamowany. Sumeryjski umarł jako język żywy, 
-		a sumeryjskie dziedzictwo przejęli Akadowie od tego czasu zwani Babilończykami ...`,
 
     "Nadrzędne siły miały charakter niepoznawalny, a ich źródło pozostawało niewyjaśnione ..."
 
@@ -676,10 +675,10 @@ export const dates = [
 	"16.12.2020",
 	"05.10.2020",
 
+	"17.09.2026",
 	"06.06.2021",
 	"28.04.2021",
 	"23.01.2021",
-	"08.11.2020",
 
     ""
 ];
@@ -691,10 +690,10 @@ export const alt = [
 	"Podobizna Ur-Nansze",
 	"Pismo",
 	
+	"Miasto Ur",
 	"Sumeryjska lista królów",
 	"Sumeryjskie miasto Ur",
 	"Tabliczka zgromadzenie bogów",
-	"Kodeks Ur-Nammy",
 
     "Bogowie na odcisku pieczęci"
 ];
