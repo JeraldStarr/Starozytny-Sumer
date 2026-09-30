@@ -31,6 +31,11 @@ export const data = {
             "url" : "/podstrony/podstrony_poziom_1_bogowie/nanna.html",
             "extand" : false
         },
+		{
+            "name" : "Ningal",
+            "url" : "/podstrony/podstrony_poziom_1_bogowie/ningal.html",
+            "extand" : false
+        },
         {
             "name" : "Utu",
             "url" : "/podstrony/podstrony_poziom_1_bogowie/utu.html",
@@ -602,10 +607,10 @@ export const data = {
 
 }
 export const urls = [
+	'/podstrony/podstrony_poziom_1_bogowie/ningal.html',
 	"/podstrony/podstrony_poziom_1_sztuka/poziom_2/relief/stela_sepow.html",
 	"/podstrony/podstrony-historia/krolowie/puzer-mama.html",
 	"/podstrony/podstrony-historia/krolowie/utuhengal.html",
-	"/podstrony/podstrony-historia/krolowie/ur-nansze.html",
 	
 	"/podstrony/podstrony_poziom_1_miasta/ur.html",
 	"/podstrony/podstrony_poziom_1_sztuka/plaskorzezba.html",
@@ -617,10 +622,10 @@ export const urls = [
 
 // articles' titles
 export const titles = [
+	"Ningal",
 	"Stela Sępów",
 	"Puzer-Mama",
 	"Utuhengal",
-	"Ur-Nansze",
 	
 	"Ur",
 	"Płaskorzeźba",
@@ -632,10 +637,10 @@ export const titles = [
 
 // urls for articles' icons 
 export const iconsURLs = [
+	"/grafika/ikonka/ikonka_standardowa.gif",
 	"/grafika/ikonka/stela_sepow.png",
 	"/grafika/ikonka/ikonka_standardowa.gif",
 	"/grafika/ikonka/ikonka_standardowa.gif",
-	"/grafika/ikonka/ur-nansze.png",
 
 	"/grafika/ikonka/ur.gif",
 	"/grafika/ikonka/plaskorzezba.gif",
@@ -647,14 +652,13 @@ export const iconsURLs = [
 
 // fragmenty tekstów z artykułów
 export const texts = [
+	`Kult Ningal był związany z okręgiem sakralnym w północnej części Ur, stanowiącym najważniejszą część...`,
 	`Powierzchowny obserwator zadowoli się tym, że ponad tarczami widać dziewięć głów w hełmach. 
 	Jednakże niżej znajdują się tylko cztery tarcze, ale za to ...`,
 	`Przejął kontrolę na miastem za panowania Szar-kali-szarriego z dynastii akadyjskiej. 
 	W inskrypcji królewskiej Puzer-Mama otrzymuje różne dary od bogów ...`,
 	`Po zwycięstwie Utuhengala w Sumerach zaszła zmiana mentalna. Nie myślano już tylko o własnym 
 	mieście, jako o ojczyźnie, lecz pojmowano ją szerzej – jako cały kraj ...`,
-	`Teksty wspominają o nim jako o budowniczym kanałów i świątyń dla Ningirsu oraz Bau. 
-	Na potrzeby swoich prac sprowadzał drewno i kamień z gór Masz ...`,
 
 	`Ur powstało w okresie Ubajd, prawdopodobnie pod koniec VI tysiąclecia p.n.e. Z niewielkiej osady stopniowo przekształciło się w ...`,
 	`Reliefy są bardzo dobrym źródłem informacji nie tylko o sztuce, ale również i o życiu Sumerów. 
@@ -670,10 +674,10 @@ export const texts = [
 
 // daty dodania bądź aktualizacji artykułów
 export const dates = [
+	"30.09.2026",
 	"06.06.2021",
 	"13.02.2021",
 	"16.12.2020",
-	"05.10.2020",
 
 	"17.09.2026",
 	"06.06.2021",
@@ -686,9 +690,9 @@ export const dates = [
 // treści do znacznika alt
 export const alt = [
 	"Pismo",
+	"Pismo",
 	"Utuhengal",
 	"Podobizna Ur-Nansze",
-	"Pismo",
 	
 	"Miasto Ur",
 	"Sumeryjska lista królów",
