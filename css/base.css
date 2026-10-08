@@ -129,7 +129,8 @@ body {
     font-style: italic;
 }
 
-.article-dates header {
+.article-dates span {
+    display: block;
     font-style: italic;
 }
 
