@@ -703,7 +703,7 @@ export const alt = [
 ];
 
 export const watermark = {
-	alt: "Skrzydlaty dysk symbolizował sumeryjskich bogów",
+	alt: "Enlil",
 	path: "/grafika/zdjecia/enlil_wizerunek.gif"
 }
 
@@ -719,6 +719,7 @@ export const asideHeaders = {
 // ## nowe
 
 // Enmerkar i Pan Arraty
+// Giparu
 
 // ##aktualizacja
 
