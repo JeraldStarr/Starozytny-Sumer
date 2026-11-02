@@ -725,3 +725,4 @@ export const asideHeaders = {
 
 // Groby królewskie w Ur
 // Nauka
+// Bogowie
