@@ -612,10 +612,10 @@ export const urls = [
 	"/podstrony/podstrony-historia/krolowie/puzer-mama.html",
 	"/podstrony/podstrony-historia/krolowie/utuhengal.html",
 	
+	"/podstrony/podstrony_poziom_1/krolewskie_grob_ur.html",
 	"/podstrony/podstrony_poziom_1_miasta/ur.html",
 	"/podstrony/podstrony_poziom_1_sztuka/plaskorzezba.html",
 	"/podstrony/podstrony_poziom_1_podania/sumeryjska_lista_krolow.html",
-	"/podstrony/miasta.html",
 
     "/podstrony/bogowie.html"
 ];
@@ -627,10 +627,10 @@ export const titles = [
 	"Puzer-Mama",
 	"Utuhengal",
 	
+	"Groby królewskie",
 	"Ur",
 	"Płaskorzeźba",
 	"Sumeryjska lista królów",
-	"Sumeryjskie miasta",
 
     "Sumeryjscy bogowie"
 ];
@@ -642,10 +642,10 @@ export const iconsURLs = [
 	"/grafika/ikonka/ikonka_standardowa.gif",
 	"/grafika/ikonka/ikonka_standardowa.gif",
 
+	"/grafika/ikonka/groby_krolewskie.jpg",
 	"/grafika/ikonka/ur.gif",
 	"/grafika/ikonka/plaskorzezba.gif",
 	"/grafika/ikonka/sumeryjska_lista_krolow.gif",
-	"/grafika/ikonka/miasta.gif",
 
     "/grafika/ikonka/bogowie.gif"
 ];
@@ -660,13 +660,12 @@ export const texts = [
 	`Po zwycięstwie Utuhengala w Sumerach zaszła zmiana mentalna. Nie myślano już tylko o własnym 
 	mieście, jako o ojczyźnie, lecz pojmowano ją szerzej – jako cały kraj ...`,
 
+	`Złożenie zmarłych i wyposażenia nie kończyło ceremonii. Szyb grobowy stopniowo zasypywano, a proces ten mógł być wielokrotnie przerywany ...`,
 	`Ur powstało w okresie Ubajd, prawdopodobnie pod koniec VI tysiąclecia p.n.e. Z niewielkiej osady stopniowo przekształciło się w ...`,
 	`Reliefy są bardzo dobrym źródłem informacji nie tylko o sztuce, ale również i o życiu Sumerów. 
 	Patrząc na płaskorzeźbione przedstawienia odbiorca nie gubi się w nieznanych szczegółach religii ...`,
 	`Nie ma żadnego powodu, żeby ufać informacjom zawartym w tym dokumencie. Nie da się według 
 	Sumeryjskiej listy królów zrekonstruować chronologii władców sumeryjskich ...`,
-	`Zabudowa była na ogół nieuporządkowana, a miasta przecinały wąskie, niekiedy kręte lub ślepe 
-	uliczki. Wiele z nich prowadziło do głównej części miasta, czyli ... `,
 
     "Nadrzędne siły miały charakter niepoznawalny, a ich źródło pozostawało niewyjaśnione ..."
 
@@ -679,10 +678,10 @@ export const dates = [
 	"13.02.2021",
 	"16.12.2020",
 
+	"02.11.2026",
 	"17.09.2026",
 	"06.06.2021",
 	"28.04.2021",
-	"23.01.2021",
 
     ""
 ];
@@ -694,10 +693,10 @@ export const alt = [
 	"Utuhengal",
 	"Podobizna Ur-Nansze",
 	
+	"Przekrój grobów królewskich",
 	"Miasto Ur",
 	"Sumeryjska lista królów",
 	"Sumeryjskie miasto Ur",
-	"Tabliczka zgromadzenie bogów",
 
     "Bogowie na odcisku pieczęci"
 ];
@@ -723,6 +722,5 @@ export const asideHeaders = {
 
 // ##aktualizacja
 
-// Groby królewskie w Ur
 // Nauka
 // Bogowie
