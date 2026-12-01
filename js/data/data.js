@@ -612,10 +612,10 @@ export const data = {
 
 }
 export const urls = [
+	"/podstrony/podstrony_poziom_1_podania/enmerkar_i_pan_aratty.html",
 	'/podstrony/podstrony_poziom_1_bogowie/ningal.html',
 	"/podstrony/podstrony_poziom_1_sztuka/poziom_2/relief/stela_sepow.html",
 	"/podstrony/podstrony-historia/krolowie/puzer-mama.html",
-	"/podstrony/podstrony-historia/krolowie/utuhengal.html",
 	
 	"/podstrony/podstrony_poziom_1/krolewskie_grob_ur.html",
 	"/podstrony/podstrony_poziom_1_miasta/ur.html",
@@ -727,3 +727,4 @@ export const asideHeaders = {
 
 // Nauka
 // Bogowie
+// Miasta
