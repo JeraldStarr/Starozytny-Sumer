@@ -31,6 +31,11 @@ export const data = {
             "url" : "/podstrony/podstrony_poziom_1_bogowie/nanna.html",
             "extand" : false
         },
+		{
+            "name" : "Ningal",
+            "url" : "/podstrony/podstrony_poziom_1_bogowie/ningal.html",
+            "extand" : false
+        },
         {
             "name" : "Utu",
             "url" : "/podstrony/podstrony_poziom_1_bogowie/utu.html",
@@ -113,7 +118,12 @@ export const data = {
                 "name" : "Enuma elisz",
                 "url" : "/podstrony/podstrony_poziom_1_podania/enuma_elisz.html",
                 "extand" : false
-            }
+            },
+			{
+				"name": "Enmerkar i Pan Arraty",
+				"url": "/podstrony/podstrony_poziom_1_podania/enmerkar_i_pan_aratty.html",
+				"extand" : false
+			}
         ]
 	},
 	{
@@ -602,68 +612,64 @@ export const data = {
 
 }
 export const urls = [
+	"/podstrony/podstrony_poziom_1_podania/enmerkar_i_pan_aratty.html",
+	'/podstrony/podstrony_poziom_1_bogowie/ningal.html',
 	"/podstrony/podstrony_poziom_1_sztuka/poziom_2/relief/stela_sepow.html",
 	"/podstrony/podstrony-historia/krolowie/puzer-mama.html",
-	"/podstrony/podstrony-historia/krolowie/utuhengal.html",
-	"/podstrony/podstrony-historia/krolowie/ur-nansze.html",
 	
+	"/podstrony/podstrony_poziom_1/krolewskie_grob_ur.html",
+	"/podstrony/podstrony_poziom_1_miasta/ur.html",
 	"/podstrony/podstrony_poziom_1_sztuka/plaskorzezba.html",
 	"/podstrony/podstrony_poziom_1_podania/sumeryjska_lista_krolow.html",
-	"/podstrony/miasta.html",
-	"/podstrony/podstrony-historia/sumerowie_semici.html",
 
     "/podstrony/bogowie.html"
 ];
 
 // articles' titles
 export const titles = [
+	"Enmerkar i Pan Aratty",
+	"Ningal",
 	"Stela Sępów",
 	"Puzer-Mama",
-	"Utuhengal",
-	"Ur-Nansze",
 	
+	"Groby królewskie",
+	"Ur",
 	"Płaskorzeźba",
 	"Sumeryjska lista królów",
-	"Sumeryjskie miasta",
-	"Sumerowie i Semici",
 
     "Sumeryjscy bogowie"
 ];
 
 // urls for articles' icons 
 export const iconsURLs = [
+	"/grafika/ikonka/enmerkar_i_pan_aratty.png",
+	"/grafika/ikonka/ikonka_standardowa.gif",
 	"/grafika/ikonka/stela_sepow.png",
 	"/grafika/ikonka/ikonka_standardowa.gif",
-	"/grafika/ikonka/ikonka_standardowa.gif",
-	"/grafika/ikonka/ur-nansze.png",
 
+	"/grafika/ikonka/groby_krolewskie.jpg",
+	"/grafika/ikonka/ur.gif",
 	"/grafika/ikonka/plaskorzezba.gif",
 	"/grafika/ikonka/sumeryjska_lista_krolow.gif",
-	"/grafika/ikonka/miasta.gif",
-	"/grafika/ikonka/ikonka_standardowa.gif",
 
     "/grafika/ikonka/bogowie.gif"
 ];
 
 // fragmenty tekstów z artykułów
 export const texts = [
+	`Największym problemem pozostaje charakter samego źródła. Enmerkar i pan Aratty nie jest opisem geograficznym ani relacją...`,
+	`Kult Ningal był związany z okręgiem sakralnym w północnej części Ur, stanowiącym najważniejszą część...`,
 	`Powierzchowny obserwator zadowoli się tym, że ponad tarczami widać dziewięć głów w hełmach. 
 	Jednakże niżej znajdują się tylko cztery tarcze, ale za to ...`,
 	`Przejął kontrolę na miastem za panowania Szar-kali-szarriego z dynastii akadyjskiej. 
 	W inskrypcji królewskiej Puzer-Mama otrzymuje różne dary od bogów ...`,
-	`Po zwycięstwie Utuhengala w Sumerach zaszła zmiana mentalna. Nie myślano już tylko o własnym 
-	mieście, jako o ojczyźnie, lecz pojmowano ją szerzej – jako cały kraj ...`,
-	`Teksty wspominają o nim jako o budowniczym kanałów i świątyń dla Ningirsu oraz Bau. 
-	Na potrzeby swoich prac sprowadzał drewno i kamień z gór Masz ...`,
-	
+
+	`Złożenie zmarłych i wyposażenia nie kończyło ceremonii. Szyb grobowy stopniowo zasypywano, a proces ten mógł być wielokrotnie przerywany ...`,
+	`Ur powstało w okresie Ubajd, prawdopodobnie pod koniec VI tysiąclecia p.n.e. Z niewielkiej osady stopniowo przekształciło się w ...`,
 	`Reliefy są bardzo dobrym źródłem informacji nie tylko o sztuce, ale również i o życiu Sumerów. 
 	Patrząc na płaskorzeźbione przedstawienia odbiorca nie gubi się w nieznanych szczegółach religii ...`,
 	`Nie ma żadnego powodu, żeby ufać informacjom zawartym w tym dokumencie. Nie da się według 
 	Sumeryjskiej listy królów zrekonstruować chronologii władców sumeryjskich ...`,
-	`Zabudowa była na ogół nieuporządkowana, a miasta przecinały wąskie, niekiedy kręte lub ślepe 
-	uliczki. Wiele z nich prowadziło do głównej części miasta, czyli ... `,
-	`Na początku II tys. p.n.e. rozwój Sumeru został zahamowany. Sumeryjski umarł jako język żywy, 
-		a sumeryjskie dziedzictwo przejęli Akadowie od tego czasu zwani Babilończykami ...`,
 
     "Nadrzędne siły miały charakter niepoznawalny, a ich źródło pozostawało niewyjaśnione ..."
 
@@ -671,36 +677,36 @@ export const texts = [
 
 // daty dodania bądź aktualizacji artykułów
 export const dates = [
+	"17.11.2026",
+	"30.09.2026",
 	"06.06.2021",
 	"13.02.2021",
-	"16.12.2020",
-	"05.10.2020",
 
+	"02.11.2026",
+	"17.09.2026",
 	"06.06.2021",
 	"28.04.2021",
-	"23.01.2021",
-	"08.11.2020",
 
     ""
 ];
 
 // treści do znacznika alt
 export const alt = [
+	"Tabliczka z eposem Enmerkar i Pan Aratty",
+	"Pismo",
 	"Pismo",
 	"Utuhengal",
-	"Podobizna Ur-Nansze",
-	"Pismo",
 	
+	"Przekrój grobów królewskich",
+	"Miasto Ur",
 	"Sumeryjska lista królów",
 	"Sumeryjskie miasto Ur",
-	"Tabliczka zgromadzenie bogów",
-	"Kodeks Ur-Nammy",
 
     "Bogowie na odcisku pieczęci"
 ];
 
 export const watermark = {
-	alt: "Skrzydlaty dysk symbolizował sumeryjskich bogów",
+	alt: "Enlil",
 	path: "/grafika/zdjecia/enlil_wizerunek.gif"
 }
 
@@ -709,3 +715,16 @@ export const asideHeaders = {
 	header2: "Ostatnio aktualizowane",
 	header3: "Najczęściej odwiedzane"
 }
+
+
+// ### gotowe do opublikowania
+
+// ## nowe
+
+// Giparu
+
+// ##aktualizacja
+
+// Nauka
+// Bogowie
+// Miasta
